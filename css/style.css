@@ -1,0 +1,62 @@
+
+#bloc{
+    display: flex;
+}
+
+nav ul li{
+    display: inline;
+    margin-right: 100px;
+  }
+
+body{
+    background-color: rgb(231, 234, 231);
+    margin: 0.5%;
+    padding: 0.5%;
+    font-family: Arial, sans-serif;
+}
+
+nav{
+    background-size: cover;        
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 10vh;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Arial', sans-serif;
+
+}
+
+a{
+    color: rgba(0, 0, 0, 0.87);
+    text-decoration: none;
+}
+
+button{
+    background-color: rgb(207, 207, 207);
+}
+
+.hidden {
+    display: none;
+}
+
+
+.erreur {
+    color: red;
+    font-weight: bold;
+}
+
+.succes {
+    color: green;
+    font-weight: bold;
+}
+
+label{
+    border-radius: 8%;
+}
+h1{
+    font-size: 3em;
+}

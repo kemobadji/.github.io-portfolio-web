@@ -1,0 +1,96 @@
+<!-- 4. Projets (projets.html)
+Présentez au minimum :
+ 3 projets.
+Pour chaque projet :
+ Titre ;
+ Description ;
+ Technologies utilisées ;
+ Illustration.
+Fonction JavaScript
+Ajouter un bouton « Voir plus » permettant d'afficher des informations complémentaires. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="competences.html">Competences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>    
+    </nav>
+    </header><br><br>
+
+    <div class="projet">
+        <h2>Projet 1: Prétraitement et Nettoyage de Données Médicales</h2>
+        <a href="https://github.com/kemobadji/projet_python"><img src="images/projet1.jpg" alt="Illustration Projet 1" width="300" title="Voir le projet sur GitHub"></a>
+        <p>
+            Une clinique médicale dispose d'un fichier de données patients (patients_bruts.txt, 300 lignes) collecté depuis plusieurs sources sur plusieurs années. Ce fichier contient de nombreuses erreurs : noms mal formatés, téléphones incohérents, villes mal orthographiées, groupes sanguins invalides, valeurs manquantes et doublons.
+        </p>
+        <p><strong>Technologies :</strong>Python standard, Git & GitHub</p>
+        <button type="button" class="voir-details">Voir plus</button>
+        <div class="details hidden">
+            <ul>
+                <li><strong>Objectif:</strong> Développer une application Python capable de lire ce fichier, détecter les anomalies, nettoyer les données et produire un dataset final exploitable, accompagné d'un rapport statistique.</li> <br>
+                <li><strong>Compétences mobilisées:</strong> Manipulation de chaînes de caractères, expressions régulières, gestion des exceptions, lecture/écriture de fichiers, et organisation modulaire du code conformément au programme de Python 1.</li> <br>
+                <li><strong>Résultat:</strong> Un dataset propre et fiable (patients_propres.csv) accompagné d'un rapport détaillant les statistiques et les erreurs corrigées, prêt à être utilisé par une équipe data science.</li>
+            </ul>
+        </div>
+    </div>
+    <br>
+
+    <div class="projet">
+        <h2>Projet 2: PROJET GIT — COLLABORATION EN ÉQUIPE</h2>
+        <a href="https://github.com/mariamat285/site-vitrine-groupe-A"><img src="images/projet2.jpg" alt="Illustration Projet 2" width="300" title="Voir le projet sur GitHub"></a>
+        <p>
+           Projet Git — Collaboration en équipe est un projet pédagogique de création d'un site vitrine en HTML/CSS/JS pur, réalisé en groupes de 5 étudiants sur une durée d'une semaine (1ère année). Chaque groupe choisit librement un thème (restaurant, association, boutique, agence web, ONG, cabinet médical, etc.) et doit livrer un site complet assemblé sur la branche main, accompagné d'un README professionnel et de captures d'écran.
+        </p>
+        <p><strong>Technologies :</strong> HTML5, CSS3, JavaScript, Git & GitHub</p>
+        <button type="button" class="voir-details">Voir plus</button>
+        <div class="details hidden">
+             <ul>
+                <li><strong>Objectif:</strong> L'objectif central n'est pas seulement le code, mais la maîtrise du workflow Git en équipe : chaque membre travaille sur sa propre branche, avec des commits réguliers, des synchronisations quotidiennes (fetch/merge) et une intégration finale gérée par un chef de projet qui fusionne toutes les branches dans main.</li> <br>
+                <li><strong>Compétences mobilisées:</strong> HTML5 / CSS3 / JavaScript (formulaires, validation côté client, animations CSS, responsive design, Flexbox/Grid)
+                Git & GitHub : init, clone, branch, commit, push, fetch, merge, résolution de conflits
+                Rédaction de documentation technique (README.md)</li> <br>
+                <li><strong>Résultat:</strong> Un dépôt GitHub structuré : index.html, about.html, services.html, contact.html, style.css, script.js, dossier assets/ (images + captures d'écran)
+                Un README.md complet : présentation du groupe, tableau des membres/rôles/branches, instructions de lancement, captures d'écran, fonctionnalités, difficultés rencontrées
+                Un historique Git traçable : minimum 5 commits par membre avec messages descriptifs (init:, feat:, fix:, style:), vérifiables individuellement via git log --author</li>
+            </ul>
+        </div>
+    </div>
+    <br>
+
+    <div class="projet">
+        <h2>Projet 3: Analyse des ventes d'un supermarché</h2>
+        <a href="https://github.com/mariamat285/Projet_stat"><img src="images/projet3.jpg" alt="Illustration Projet 3" width="300" title="Voir le projet sur GitHub"></a>
+        <p>
+            Analyse des ventes d'un supermarché est un projet de data analysis appliqué à un cas concret de commerce de détail. À partir d'un jeu de données de transactions (date, produit, catégorie, prix unitaire, quantité, client), le projet vise à transformer des données brutes en informations exploitables pour la prise de décision commerciale.
+        </p>
+        <p><strong>Technologies :</strong> Python, Pandas, Matplotlib, Seaborn, Git et GitHub</p>
+        <button type="button" class="voir-details">Voir plus</button>
+        <div class="details hidden">
+            <ul>
+                <li><strong>Objectif:</strong> Aider un supermarché à mieux comprendre les habitudes d'achat de ses clients afin d'identifier les leviers d'amélioration des ventes : quels produits et catégories sont les plus rentables, comment le prix influence le comportement d'achat, et quelle est la probabilité de certains événements de vente.</li> <br>
+                <li><strong>Compétences mobilisées:</strong> Manipulation de données avec Pandas (chargement, nettoyage, transformation, groupby, agg)
+                Création de colonnes calculées et conversion de types (dates, valeurs numériques)
+                Visualisation de données avec Matplotlib et Seaborn (barplots, comparaisons multi-graphiques)
+                Génération de rapports automatisés (PDF avec ReportLab)</li> <br>
+                <li><strong>Résultat:</strong> Analyse des ventes d'un supermarché : étude statistique des comportements d'achat à partir d'un jeu de données transactionnel (prix, quantités, catégories), combinant analyse descriptive, corrélation, dénombrement et probabilités pour identifier les leviers d'amélioration des ventes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!-- . Contact (contact.html)
+Créer un formulaire contenant :
+ Nom ;
+ Prénom ;
+ Email ;
+ Sujet ;
+ Message ;
+ Bouton Envoyer.
+Fonction JavaScript
+Valider les informations saisies :
+ Tous les champs doivent être obligatoires ;
+ L'adresse e-mail doit être valide ;
+ Un message d'erreur ou de confirmation doit être affiché.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="apropos.html">A propos</a></li>
+            <li><a href="competences.html">Competences</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>    
+    </nav>
+    </header><br><br>
+    <p>
+        Si vous souhaitez me contacter pour discuter de projets, poser des questions ou simplement échanger des idées, n'hésitez pas à remplir le formulaire ci-dessous. Je suis toujours ouvert à de nouvelles opportunités et collaborations, et j'apprécie l'intérêt que vous portez à mon travail. Votre message sera traité avec soin, et je m'efforcerai de répondre dans les plus brefs délais. Merci de votre visite sur mon portfolio, et j'espère avoir l'occasion de collaborer avec vous bientôt !
+    </p>
+<fieldset>
+    <form action="https://api.web3forms.com/submit" method="post" id="contact-form">
+        <input type="hidden" name="access_key" value="a33e1394-4698-4fa9-90ef-cfccb12f2e4e">
+        <label for="nom">Nom:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" name="nom" id="nom" title="Renseigner votre nom" required><br><br>
+        <label for="prenom">Prenom:</label>&nbsp;
+        <input type="text" name="prenom" id="prenom" title="Renseigner votre prenom" required><br><br>
+        <label for="email">Email:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="email" name="email" id="email" title="Renseigner votre email" required><br><br>
+        <label for="subject">Sujet:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" name="subject" id="subject" title="Renseigner le sujet de votre message" required><br><br>
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" cols="30" rows="5" title="Renseigner votre message" required></textarea><br><br>
+        <div id="form-message"></div>
+        <button type="submit">Envoyer&rArr;</button>
+    </form>
+</fieldset>
+<script src="js/script.js"></script>
+</body>
+</html>
